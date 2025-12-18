@@ -242,24 +242,14 @@ python main.py
 
 ## 更新日志
 
-- **v1.1.0**：
-  - 新增2个表情包（挠头、骑士冲锋）
-  - 所有处理脚本符合PEP 8命名规范
-  - 新增requirements.txt依赖管理
-  - 新增ARCHITECTURE.md架构文档
-  - 优化GUI界面
-  - 精简utils.py工具函数
-  - 改进错误处理
-  - 更新README.md文档
-
-- **v1.0.0**：初始版本，整合30个表情包生成脚本
+- **v1.0.0**：初始版本，整合32个表情包生成脚本
 
 ## 联系方式
 
 如有问题或建议，欢迎通过以下方式联系：
 
-- GitHub Issue：[项目地址]
-- Email：[邮箱地址]
+- GitHub Issue：[https://github.com/Hsazyg/-/issues]
+- Email：[3550875361@qq.com]
 
 ## 技术文档
 
